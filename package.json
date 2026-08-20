@@ -1,0 +1,21 @@
+{
+  "name": "gitlab-commit-exporter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Export styled GitLab commit reports from .env to Excel",
+  "main": "gitlab_commits.js",
+  "scripts": {
+    "export": "export.cmd",
+    "start": "export.cmd",
+    "test": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/run-node.ps1 test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@11.19.0",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0"
+  }
+}
